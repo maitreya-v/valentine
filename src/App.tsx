@@ -12,23 +12,25 @@ export default function Page() {
 
   const getNoButtonText = () => {
     const phrases = [
-      "No",
+      "No 😐",
       "Are you sure?",
-      "What if I asked really nicely?",
-      "Pretty please",
-      "With a chocolate rice cake on top",
-      "What about a matcha frostie",
-      "PLEASE POOKIE",
-      "But :*(",
-      "I am going to die",
-      "Yep im dead",
-      "ok ur talking to nathan's ghost",
-      "please babe",
-      ":((((",
-      "PRETTY PLEASE",
-      "Estoy muerto",
-      "No :(",
+      "Ekda vichar kar na 😌",
+      "Thodasa please?",
+      "Pretty please 😭",
+      "Arey yaar, maan ja na",
+      "Chocolate cake aanu ka?",
+      "Vadapav treat Maitreya deil 🥺",
+      "Matcha frostie + Maitreya?",
+      "PLEASE POOKIE 😭",
+      "Maitreya la kharach vait vattay",
+      "Maitreya cha heart officially broken 💔",
+      "Mi literally Devdas jhaloy",
+      "PLEASE NA 😩",
+      "Ek chance tari de",
+      "Nahi mhanaycha vichar aahe ka?",
+      "Ok fine… Maitreya radtoy 😭",
     ];
+
 
     return phrases[Math.min(noCount, phrases.length - 1)];
   };
@@ -38,7 +40,7 @@ export default function Page() {
       {yesPressed ? (
         <>
           <img src="https://media.tenor.com/gUiu1zyxfzYAAAAi/bear-kiss-bear-kisses.gif" />
-          <div className="my-4 text-4xl font-bold">WOOOOOO!!! I love you pookie!! ;))</div>
+          <div className="my-4 text-4xl font-bold">WOOOOHOOOO!!! you are my pookie!! ;))</div>
         </>
       ) : (
         <>
